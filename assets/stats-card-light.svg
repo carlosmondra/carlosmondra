@@ -2,42 +2,42 @@
 <rect x="0.5" y="0.5" width="479" height="261" rx="6" fill="#ffffff" stroke="#d0d7de"/>
 <text x="20" y="36" font-size="16" fill="#0969da" font-weight="600">Last 12 months</text>
 <text x="20" y="56" font-size="12" fill="#59636e">Jan 2026 – Dec 2026</text>
-<text x="20" y="96" font-size="22" fill="#1f2328" font-weight="600">1,832</text>
+<text x="20" y="96" font-size="22" fill="#1f2328" font-weight="600">1,866</text>
 <text x="20" y="114" font-size="11.5" fill="#59636e">commits</text>
-<text x="130" y="96" font-size="22" fill="#1f2328" font-weight="600">443</text>
+<text x="130" y="96" font-size="22" fill="#1f2328" font-weight="600">448</text>
 <text x="130" y="114" font-size="11.5" fill="#59636e">PRs opened</text>
-<text x="240" y="96" font-size="22" fill="#1f2328" font-weight="600">476</text>
+<text x="240" y="96" font-size="22" fill="#1f2328" font-weight="600">482</text>
 <text x="240" y="114" font-size="11.5" fill="#59636e">PRs reviewed</text>
-<text x="350" y="96" font-size="22" fill="#1f2328" font-weight="600">170</text>
+<text x="350" y="96" font-size="22" fill="#1f2328" font-weight="600">187</text>
 <text x="350" y="114" font-size="11.5" fill="#59636e">issues</text>
 <rect x="20" y="132" width="33" height="70" rx="2" fill="#eff2f5"/>
-<rect class="bar" x="20" y="175.5" width="33" height="26.5" rx="2" fill="#2da44e"/>
+<rect class="bar" x="20" y="175.57" width="33" height="26.43" rx="2" fill="#2da44e"/>
 <rect x="57" y="132" width="33" height="70" rx="2" fill="#eff2f5"/>
-<rect class="bar" x="57" y="172.03" width="33" height="29.97" rx="2" fill="#2da44e"/>
+<rect class="bar" x="57" y="172.1" width="33" height="29.9" rx="2" fill="#2da44e"/>
 <rect x="94" y="132" width="33" height="70" rx="2" fill="#eff2f5"/>
-<rect class="bar" x="94" y="150.09" width="33" height="51.91" rx="2" fill="#2da44e"/>
+<rect class="bar" x="94" y="150.23" width="33" height="51.77" rx="2" fill="#2da44e"/>
 <rect x="131" y="132" width="33" height="70" rx="2" fill="#eff2f5"/>
-<rect class="bar" x="131" y="135.84" width="33" height="66.16" rx="2" fill="#2da44e"/>
+<rect class="bar" x="131" y="136.01" width="33" height="65.99" rx="2" fill="#2da44e"/>
 <rect x="168" y="132" width="33" height="70" rx="2" fill="#eff2f5"/>
-<rect class="bar" x="168" y="157.77" width="33" height="44.23" rx="2" fill="#2da44e"/>
+<rect class="bar" x="168" y="157.89" width="33" height="44.11" rx="2" fill="#2da44e"/>
 <rect x="205" y="132" width="33" height="70" rx="2" fill="#eff2f5"/>
-<rect class="bar" x="205" y="172.03" width="33" height="29.97" rx="2" fill="#2da44e"/>
+<rect class="bar" x="205" y="172.1" width="33" height="29.9" rx="2" fill="#2da44e"/>
 <rect x="242" y="132" width="33" height="70" rx="2" fill="#eff2f5"/>
-<rect class="bar" x="242" y="156.67" width="33" height="45.33" rx="2" fill="#2da44e"/>
+<rect class="bar" x="242" y="156.79" width="33" height="45.21" rx="2" fill="#2da44e"/>
 <rect x="279" y="132" width="33" height="70" rx="2" fill="#eff2f5"/>
-<rect class="bar" x="279" y="155.76" width="33" height="46.24" rx="2" fill="#2da44e"/>
+<rect class="bar" x="279" y="155.88" width="33" height="46.12" rx="2" fill="#2da44e"/>
 <rect x="316" y="132" width="33" height="70" rx="2" fill="#eff2f5"/>
 <rect class="bar" x="316" y="132" width="33" height="70" rx="2" fill="#2da44e"/>
 <rect x="353" y="132" width="33" height="70" rx="2" fill="#eff2f5"/>
-<rect class="bar" x="353" y="153.93" width="33" height="48.07" rx="2" fill="#2da44e"/>
+<rect class="bar" x="353" y="153.15" width="33" height="48.85" rx="2" fill="#2da44e"/>
 <rect x="390" y="132" width="33" height="70" rx="2" fill="#eff2f5"/>
-<rect class="bar" x="390" y="140.41" width="33" height="61.59" rx="2" fill="#2da44e"/>
+<rect class="bar" x="390" y="139.66" width="33" height="62.34" rx="2" fill="#2da44e"/>
 <rect x="427" y="132" width="33" height="70" rx="2" fill="#eff2f5"/>
-<rect class="bar" x="427" y="187.93" width="33" height="14.07" rx="2" fill="#2da44e"/>
+<rect class="bar" x="427" y="178.67" width="33" height="23.33" rx="2" fill="#2da44e"/>
 <text x="36.5" y="218" font-size="10.5" fill="#59636e" text-anchor="middle">Jan</text>
 <text x="147.5" y="218" font-size="10.5" fill="#59636e" text-anchor="middle">Apr</text>
 <text x="258.5" y="218" font-size="10.5" fill="#59636e" text-anchor="middle">Jul</text>
 <text x="369.5" y="218" font-size="10.5" fill="#59636e" text-anchor="middle">Oct</text>
 <text x="443.5" y="218" font-size="10.5" fill="#59636e" text-anchor="middle">Dec</text>
-<text x="460" y="246" font-size="10.5" fill="#59636e" text-anchor="end">Includes private contributions · Updated 2026-12-03</text>
+<text x="460" y="246" font-size="10.5" fill="#59636e" text-anchor="end">Includes private contributions · Updated 2026-12-04</text>
 </svg>
